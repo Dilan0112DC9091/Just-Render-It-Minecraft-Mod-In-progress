@@ -1,0 +1,15 @@
+{
+    "required": true,
+    "package": "com.dilandev.just_render_it.client.mixin",
+    "compatibilityLevel": "JAVA_17",
+    "client": [
+        "TitleScreenMixin",
+        "RenderTargetMixin"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    },
+    "overwrites": {
+        "requireAnnotations": true
+    }
+}

@@ -1,0 +1,38 @@
+{
+    "schemaVersion": 1,
+    "id": "just-render-it",
+    "version": "${version}",
+    "name": "Just Render It",
+    "description": "An offline, high-quality cinematic video renderer with frame-by-frame GPU capture, auto-FFmpeg setup, and camera keyframe studio.",
+    "authors": [
+        "DilanDev"
+    ],
+    "contact": {
+        "homepage": "https://github.com/dilandev/just-render-it",
+        "sources": "https://github.com/dilandev/just-render-it"
+    },
+    "license": "MIT",
+    "icon": "assets/just-render-it/icon.png",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+            "com.dilandev.just_render_it.JustRenderIt"
+        ],
+        "client": [
+            "com.dilandev.just_render_it.client.JustRenderItClient"
+        ]
+    },
+    "mixins": [
+        "just-render-it.mixins.json",
+        {
+            "config": "just-render-it.client.mixins.json",
+            "environment": "client"
+        }
+    ],
+    "depends": {
+        "fabricloader": ">=0.19.3",
+        "minecraft": "~1.20.1",
+        "java": ">=17",
+        "fabric-api": "*"
+    }
+}
